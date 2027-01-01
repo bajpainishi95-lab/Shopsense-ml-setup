@@ -1,0 +1,1563 @@
+[
+  {
+    "sku": "SKU0301",
+    "name": "Supplier B item 301",
+    "price": 479.26,
+    "stock": 56
+  },
+  {
+    "sku": "SKU0302",
+    "name": "Supplier B item 302",
+    "price": 1012.36,
+    "stock": 290
+  },
+  {
+    "sku": "SKU0303",
+    "name": "Supplier B item 303",
+    "price": 1512.11,
+    "stock": 111
+  },
+  {
+    "sku": "SKU0304",
+    "name": "Supplier B item 304",
+    "price": 352.01,
+    "stock": 111
+  },
+  {
+    "sku": "SKU0305",
+    "name": "Supplier B item 305",
+    "price": 1584.22,
+    "stock": 229
+  },
+  {
+    "sku": "SKU0306",
+    "name": "Supplier B item 306",
+    "price": 318.38,
+    "stock": 250
+  },
+  {
+    "sku": "SKU0307",
+    "name": "Supplier B item 307",
+    "price": 2324.31,
+    "stock": 309
+  },
+  {
+    "sku": "SKU0308",
+    "name": "Supplier B item 308",
+    "price": 1367.23,
+    "stock": 53
+  },
+  {
+    "sku": "SKU0309",
+    "name": "Supplier B item 309",
+    "price": 2152.42,
+    "stock": 271
+  },
+  {
+    "sku": "SKU0310",
+    "name": "Supplier B item 310",
+    "price": null,
+    "stock": 234
+  },
+  {
+    "sku": "SKU0311",
+    "name": "Supplier B item 311",
+    "price": 303.71
+  },
+  {
+    "sku": "SKU0312",
+    "name": "Supplier B item 312",
+    "price": 389.33,
+    "stock": 159
+  },
+  {
+    "sku": "SKU0313",
+    "name": "Supplier B item 313",
+    "price": 1489.12,
+    "stock": 159
+  },
+  {
+    "sku": "SKU0314",
+    "name": "Supplier B item 314",
+    "price": 2073.46,
+    "stock": 317
+  },
+  {
+    "sku": "SKU0315",
+    "name": "Supplier B item 315",
+    "price": 2019.53,
+    "stock": 239
+  },
+  {
+    "sku": "SKU0316",
+    "name": "Supplier B item 316",
+    "price": 209.8,
+    "stock": 394
+  },
+  {
+    "sku": "SKU0317",
+    "name": "Supplier B item 317",
+    "price": 1344.65,
+    "stock": 220
+  },
+  {
+    "sku": "SKU0318",
+    "name": "Supplier B item 318",
+    "price": 2043.83,
+    "stock": 5
+  },
+  {
+    "sku": "SKU0319",
+    "name": "Supplier B item 319",
+    "price": 1916.73,
+    "stock": 32
+  },
+  {
+    "sku": "SKU0320",
+    "name": "Supplier B item 320",
+    "price": 1133.41,
+    "stock": 228
+  },
+  {
+    "sku": "SKU0321",
+    "name": "Supplier B item 321",
+    "price": 1901.42,
+    "stock": 14
+  },
+  {
+    "sku": "SKU0322",
+    "name": "Supplier B item 322",
+    "price": 631.0,
+    "stock": 147
+  },
+  {
+    "sku": "SKU0323",
+    "name": "Supplier B item 323",
+    "price": 871.78,
+    "stock": 43
+  },
+  {
+    "sku": "SKU0324",
+    "name": "Supplier B item 324",
+    "price": 698.49,
+    "stock": 98
+  },
+  {
+    "sku": "SKU0325",
+    "name": "Supplier B item 325",
+    "price": 1827.43,
+    "stock": 56
+  },
+  {
+    "sku": "SKU0326",
+    "name": "Supplier B item 326",
+    "price": 1250.55,
+    "stock": 207
+  },
+  {
+    "sku": "SKU0327",
+    "name": "Supplier B item 327",
+    "price": 1823.71,
+    "stock": 258
+  },
+  {
+    "sku": "SKU0328",
+    "name": "Supplier B item 328",
+    "price": 1429.87,
+    "stock": 227
+  },
+  {
+    "sku": "SKU0329",
+    "name": "Supplier B item 329",
+    "price": 1200.34,
+    "stock": 293
+  },
+  {
+    "sku": "SKU0330",
+    "name": "Supplier B item 330",
+    "price": 1391.81,
+    "stock": 280
+  },
+  {
+    "sku": "SKU0331",
+    "name": "Supplier B item 331",
+    "price": 1154.94,
+    "stock": 208
+  },
+  {
+    "sku": "SKU0332",
+    "name": "Supplier B item 332",
+    "price": 1724.34,
+    "stock": 317
+  },
+  {
+    "sku": "SKU0333",
+    "name": "Supplier B item 333",
+    "price": 1427.51,
+    "stock": 287
+  },
+  {
+    "sku": "SKU0334",
+    "name": "Supplier B item 334",
+    "price": 1490.08,
+    "stock": 204
+  },
+  {
+    "sku": "SKU0335",
+    "name": "Supplier B item 335",
+    "price": 896.94,
+    "stock": 207
+  },
+  {
+    "sku": "SKU0336",
+    "name": "Supplier B item 336",
+    "price": 946.59,
+    "stock": 242
+  },
+  {
+    "sku": "SKU0337",
+    "name": "Supplier B item 337",
+    "price": 1541.65,
+    "stock": 288
+  },
+  {
+    "sku": "SKU0338",
+    "name": "Supplier B item 338",
+    "price": 1041.17,
+    "stock": 128
+  },
+  {
+    "sku": "SKU0339",
+    "name": "Supplier B item 339",
+    "price": 1630.95,
+    "stock": 372
+  },
+  {
+    "sku": "SKU0340",
+    "name": "Supplier B item 340",
+    "price": 326.06,
+    "stock": 375
+  },
+  {
+    "sku": "SKU0341",
+    "name": "Supplier B item 341",
+    "price": 1202.99,
+    "stock": 399
+  },
+  {
+    "sku": "SKU0342",
+    "name": "Supplier B item 342",
+    "price": 1188.63,
+    "stock": 298
+  },
+  {
+    "sku": "SKU0343",
+    "name": "Supplier B item 343",
+    "price": 1284.91,
+    "stock": 34
+  },
+  {
+    "sku": "SKU0344",
+    "name": "Supplier B item 344",
+    "price": 1152.27,
+    "stock": 167
+  },
+  {
+    "sku": "SKU0345",
+    "name": "Supplier B item 345",
+    "price": 1497.95,
+    "stock": 400
+  },
+  {
+    "sku": "SKU0346",
+    "name": "Supplier B item 346",
+    "price": 946.81,
+    "stock": 46
+  },
+  {
+    "sku": "SKU0347",
+    "name": "Supplier B item 347",
+    "price": 2209.93,
+    "stock": 313
+  },
+  {
+    "sku": "SKU0348",
+    "name": "Supplier B item 348",
+    "price": 990.65,
+    "stock": 26
+  },
+  {
+    "sku": "SKU0349",
+    "name": "Supplier B item 349",
+    "price": 1759.92,
+    "stock": 388
+  },
+  {
+    "sku": "SKU0350",
+    "name": "Supplier B item 350",
+    "price": 1709.59,
+    "stock": 47
+  },
+  {
+    "sku": "SKU0351",
+    "name": "Supplier B item 351",
+    "price": 1308.52,
+    "stock": 234
+  },
+  {
+    "sku": "SKU0352",
+    "name": "Supplier B item 352",
+    "price": 928.42,
+    "stock": 112
+  },
+  {
+    "sku": "SKU0353",
+    "name": "Supplier B item 353",
+    "price": 1992.57,
+    "stock": 205
+  },
+  {
+    "sku": "SKU0354",
+    "name": "Supplier B item 354",
+    "price": 2333.05,
+    "stock": 177
+  },
+  {
+    "sku": "SKU0355",
+    "name": "Supplier B item 355",
+    "price": 1336.39,
+    "stock": 393
+  },
+  {
+    "sku": "SKU0356",
+    "name": "Supplier B item 356",
+    "price": 1961.78,
+    "stock": 256
+  },
+  {
+    "sku": "SKU0357",
+    "name": "Supplier B item 357",
+    "price": 1125.24,
+    "stock": 214
+  },
+  {
+    "sku": "SKU0358",
+    "name": "Supplier B item 358",
+    "price": 2205.21,
+    "stock": 37
+  },
+  {
+    "sku": "SKU0359",
+    "name": "Supplier B item 359",
+    "price": 1240.93,
+    "stock": 319
+  },
+  {
+    "sku": "SKU0360",
+    "name": "Supplier B item 360",
+    "price": 1681.33,
+    "stock": 266
+  },
+  {
+    "sku": "SKU0361",
+    "name": "Supplier B item 361",
+    "price": 2104.61,
+    "stock": 287
+  },
+  {
+    "sku": "SKU0362",
+    "name": "Supplier B item 362",
+    "price": 2104.86,
+    "stock": 49
+  },
+  {
+    "sku": "SKU0363",
+    "name": "Supplier B item 363",
+    "price": 1335.34,
+    "stock": 296
+  },
+  {
+    "sku": "SKU0364",
+    "name": "Supplier B item 364",
+    "price": 1798.32,
+    "stock": 201
+  },
+  {
+    "sku": "SKU0365",
+    "name": "Supplier B item 365",
+    "price": 1985.35,
+    "stock": 303
+  },
+  {
+    "sku": "SKU0366",
+    "name": "Supplier B item 366",
+    "price": 1375.09,
+    "stock": 98
+  },
+  {
+    "sku": "SKU0367",
+    "name": "Supplier B item 367",
+    "price": 426.06,
+    "stock": 194
+  },
+  {
+    "sku": "SKU0368",
+    "name": "Supplier B item 368",
+    "price": 2202.76,
+    "stock": 59
+  },
+  {
+    "sku": "SKU0369",
+    "name": "Supplier B item 369",
+    "price": 527.03,
+    "stock": 144
+  },
+  {
+    "sku": "SKU0370",
+    "name": "Supplier B item 370",
+    "price": 1985.79,
+    "stock": 99
+  },
+  {
+    "sku": "SKU0371",
+    "name": "Supplier B item 371",
+    "price": 820.05,
+    "stock": 6
+  },
+  {
+    "sku": "SKU0372",
+    "name": "Supplier B item 372",
+    "price": 1125.63,
+    "stock": 25
+  },
+  {
+    "sku": "SKU0373",
+    "name": "Supplier B item 373",
+    "price": 2247.83,
+    "stock": 98
+  },
+  {
+    "sku": "SKU0374",
+    "name": "Supplier B item 374",
+    "price": 1473.25,
+    "stock": 361
+  },
+  {
+    "sku": "SKU0375",
+    "name": "Supplier B item 375",
+    "price": 1184.76,
+    "stock": 293
+  },
+  {
+    "sku": "SKU0376",
+    "name": "Supplier B item 376",
+    "price": 1717.37,
+    "stock": 166
+  },
+  {
+    "sku": "SKU0377",
+    "name": "Supplier B item 377",
+    "price": 547.16,
+    "stock": 166
+  },
+  {
+    "sku": "SKU0378",
+    "name": "Supplier B item 378",
+    "price": 506.45,
+    "stock": 28
+  },
+  {
+    "sku": "SKU0379",
+    "name": "Supplier B item 379",
+    "price": 557.08,
+    "stock": 93
+  },
+  {
+    "sku": "SKU0380",
+    "name": "Supplier B item 380",
+    "price": 1053.85,
+    "stock": 260
+  },
+  {
+    "sku": "SKU0381",
+    "name": "Supplier B item 381",
+    "price": 345.86,
+    "stock": 112
+  },
+  {
+    "sku": "SKU0382",
+    "name": "Supplier B item 382",
+    "price": 1360.33,
+    "stock": 121
+  },
+  {
+    "sku": "SKU0383",
+    "name": "Supplier B item 383",
+    "price": 1365.46,
+    "stock": 88
+  },
+  {
+    "sku": "SKU0384",
+    "name": "Supplier B item 384",
+    "price": 1798.17,
+    "stock": 260
+  },
+  {
+    "sku": "SKU0385",
+    "name": "Supplier B item 385",
+    "price": 1763.75,
+    "stock": 378
+  },
+  {
+    "sku": "SKU0386",
+    "name": "Supplier B item 386",
+    "price": 1852.77,
+    "stock": 239
+  },
+  {
+    "sku": "SKU0387",
+    "name": "Supplier B item 387",
+    "price": 408.39,
+    "stock": 374
+  },
+  {
+    "sku": "SKU0388",
+    "name": "Supplier B item 388",
+    "price": 1416.02,
+    "stock": 143
+  },
+  {
+    "sku": "SKU0389",
+    "name": "Supplier B item 389",
+    "price": 517.58,
+    "stock": 35
+  },
+  {
+    "sku": "SKU0390",
+    "name": "Supplier B item 390",
+    "price": 1048.4,
+    "stock": 78
+  },
+  {
+    "sku": "SKU0391",
+    "name": "Supplier B item 391",
+    "price": 840.45,
+    "stock": 285
+  },
+  {
+    "sku": "SKU0392",
+    "name": "Supplier B item 392",
+    "price": 204.96,
+    "stock": 334
+  },
+  {
+    "sku": "SKU0393",
+    "name": "Supplier B item 393",
+    "price": 759.57,
+    "stock": 148
+  },
+  {
+    "sku": "SKU0394",
+    "name": "Supplier B item 394",
+    "price": 481.58,
+    "stock": 246
+  },
+  {
+    "sku": "SKU0395",
+    "name": "Supplier B item 395",
+    "price": 1988.19,
+    "stock": 336
+  },
+  {
+    "sku": "SKU0396",
+    "name": "Supplier B item 396",
+    "price": 681.61,
+    "stock": 190
+  },
+  {
+    "sku": "SKU0397",
+    "name": "Supplier B item 397",
+    "price": 2203.65,
+    "stock": 57
+  },
+  {
+    "sku": "SKU0398",
+    "name": "Supplier B item 398",
+    "price": 715.95,
+    "stock": 111
+  },
+  {
+    "sku": "SKU0399",
+    "name": "Supplier B item 399",
+    "price": 491.8,
+    "stock": 77
+  },
+  {
+    "sku": "SKU0400",
+    "name": "Supplier B item 400",
+    "price": 953.58,
+    "stock": 310
+  },
+  {
+    "sku": "SKU0401",
+    "name": "Supplier B item 401",
+    "price": 804.55,
+    "stock": 360
+  },
+  {
+    "sku": "SKU0402",
+    "name": "Supplier B item 402",
+    "price": 2361.0,
+    "stock": 246
+  },
+  {
+    "sku": "SKU0403",
+    "name": "Supplier B item 403",
+    "price": 1677.42,
+    "stock": 336
+  },
+  {
+    "sku": "SKU0404",
+    "name": "Supplier B item 404",
+    "price": 546.15,
+    "stock": 298
+  },
+  {
+    "sku": "SKU0405",
+    "name": "Supplier B item 405",
+    "price": 1614.8,
+    "stock": 329
+  },
+  {
+    "sku": "SKU0406",
+    "name": "Supplier B item 406",
+    "price": 2120.34,
+    "stock": 67
+  },
+  {
+    "sku": "SKU0407",
+    "name": "Supplier B item 407",
+    "price": 888.93,
+    "stock": 236
+  },
+  {
+    "sku": "SKU0408",
+    "name": "Supplier B item 408",
+    "price": 770.41,
+    "stock": 219
+  },
+  {
+    "sku": "SKU0409",
+    "name": "Supplier B item 409",
+    "price": 1331.26,
+    "stock": 101
+  },
+  {
+    "sku": "SKU0410",
+    "name": "Supplier B item 410",
+    "price": 651.92,
+    "stock": 148
+  },
+  {
+    "sku": "SKU0411",
+    "name": "Supplier B item 411",
+    "price": 1873.39,
+    "stock": 374
+  },
+  {
+    "sku": "SKU0412",
+    "name": "Supplier B item 412",
+    "price": 1072.68,
+    "stock": 125
+  },
+  {
+    "sku": "SKU0413",
+    "name": "Supplier B item 413",
+    "price": 1779.9,
+    "stock": 303
+  },
+  {
+    "sku": "SKU0414",
+    "name": "Supplier B item 414",
+    "price": 1570.13,
+    "stock": 40
+  },
+  {
+    "sku": "SKU0415",
+    "name": "Supplier B item 415",
+    "price": 623.8,
+    "stock": 268
+  },
+  {
+    "sku": "SKU0416",
+    "name": "Supplier B item 416",
+    "price": 1279.17,
+    "stock": 297
+  },
+  {
+    "sku": "SKU0417",
+    "name": "Supplier B item 417",
+    "price": 611.08
+  },
+  {
+    "sku": "SKU0418",
+    "name": "Supplier B item 418",
+    "price": 1675.68,
+    "stock": 191
+  },
+  {
+    "sku": "SKU0419",
+    "name": "Supplier B item 419",
+    "price": 474.59,
+    "stock": 53
+  },
+  {
+    "sku": "SKU0420",
+    "name": "Supplier B item 420",
+    "price": 1905.14,
+    "stock": 62
+  },
+  {
+    "sku": "SKU0421",
+    "name": "Supplier B item 421",
+    "price": 2093.9,
+    "stock": 172
+  },
+  {
+    "sku": "SKU0422",
+    "name": "Supplier B item 422",
+    "price": 1670.83,
+    "stock": 60
+  },
+  {
+    "sku": "SKU0423",
+    "name": "Supplier B item 423",
+    "price": 2273.53,
+    "stock": 84
+  },
+  {
+    "sku": "SKU0424",
+    "name": "Supplier B item 424",
+    "price": 1643.92,
+    "stock": 85
+  },
+  {
+    "sku": "SKU0425",
+    "name": "Supplier B item 425",
+    "price": 1643.66,
+    "stock": 347
+  },
+  {
+    "sku": "SKU0426",
+    "name": "Supplier B item 426",
+    "price": 2474.96,
+    "stock": 127
+  },
+  {
+    "sku": "SKU0427",
+    "name": "Supplier B item 427",
+    "price": 900.55,
+    "stock": 350
+  },
+  {
+    "sku": "SKU0428",
+    "name": "Supplier B item 428",
+    "price": 835.88,
+    "stock": 111
+  },
+  {
+    "sku": "SKU0429",
+    "name": "Supplier B item 429",
+    "price": 1683.29,
+    "stock": 277
+  },
+  {
+    "sku": "SKU0430",
+    "name": "Supplier B item 430",
+    "price": 2482.69,
+    "stock": 120
+  },
+  {
+    "sku": "SKU0431",
+    "name": "Supplier B item 431",
+    "price": 1286.3,
+    "stock": 162
+  },
+  {
+    "sku": "SKU0432",
+    "name": "Supplier B item 432",
+    "price": 1607.17,
+    "stock": 80
+  },
+  {
+    "sku": "SKU0433",
+    "name": "Supplier B item 433",
+    "price": 1768.35,
+    "stock": 164
+  },
+  {
+    "sku": "SKU0434",
+    "name": "Supplier B item 434",
+    "price": 1114.22,
+    "stock": 272
+  },
+  {
+    "sku": "SKU0435",
+    "name": "Supplier B item 435",
+    "price": null,
+    "stock": 142
+  },
+  {
+    "sku": "SKU0436",
+    "name": "Supplier B item 436",
+    "price": 931.34,
+    "stock": 243
+  },
+  {
+    "sku": "SKU0437",
+    "name": "Supplier B item 437",
+    "price": 1210.77,
+    "stock": 134
+  },
+  {
+    "sku": "SKU0438",
+    "name": "Supplier B item 438",
+    "price": 2013.56
+  },
+  {
+    "sku": "SKU0439",
+    "name": "Supplier B item 439",
+    "price": 1437.64,
+    "stock": 129
+  },
+  {
+    "sku": "SKU0440",
+    "name": "Supplier B item 440",
+    "price": 1007.66,
+    "stock": 33
+  },
+  {
+    "sku": "SKU0441",
+    "name": "Supplier B item 441",
+    "price": 2305.95,
+    "stock": 54
+  },
+  {
+    "sku": "SKU0442",
+    "name": "Supplier B item 442",
+    "price": 2094.86,
+    "stock": 363
+  },
+  {
+    "sku": "SKU0443",
+    "name": "Supplier B item 443",
+    "price": 1487.99,
+    "stock": 336
+  },
+  {
+    "sku": "SKU0444",
+    "name": "Supplier B item 444",
+    "price": 1530.45,
+    "stock": 368
+  },
+  {
+    "sku": "SKU0445",
+    "name": "Supplier B item 445",
+    "price": 718.08,
+    "stock": 353
+  },
+  {
+    "sku": "SKU0446",
+    "name": "Supplier B item 446",
+    "price": 414.62,
+    "stock": 261
+  },
+  {
+    "sku": "SKU0447",
+    "name": "Supplier B item 447",
+    "price": 2123.86,
+    "stock": 128
+  },
+  {
+    "sku": "SKU0448",
+    "name": "Supplier B item 448",
+    "price": 1683.32,
+    "stock": 361
+  },
+  {
+    "sku": "SKU0449",
+    "name": "Supplier B item 449",
+    "price": 1480.35,
+    "stock": 51
+  },
+  {
+    "sku": "SKU0450",
+    "name": "Supplier B item 450",
+    "price": 723.9,
+    "stock": 1
+  },
+  {
+    "sku": "SKU0451",
+    "name": "Supplier B item 451",
+    "price": 1883.48,
+    "stock": 227
+  },
+  {
+    "sku": "SKU0452",
+    "name": "Supplier B item 452",
+    "price": 916.88,
+    "stock": 11
+  },
+  {
+    "sku": "SKU0453",
+    "name": "Supplier B item 453",
+    "price": 301.99,
+    "stock": 109
+  },
+  {
+    "sku": "SKU0454",
+    "name": "Supplier B item 454",
+    "price": 646.65,
+    "stock": 243
+  },
+  {
+    "sku": "SKU0455",
+    "name": "Supplier B item 455",
+    "price": 1854.46,
+    "stock": 388
+  },
+  {
+    "sku": "SKU0456",
+    "name": "Supplier B item 456",
+    "price": 1407.94,
+    "stock": 269
+  },
+  {
+    "sku": "SKU0457",
+    "name": "Supplier B item 457",
+    "price": 618.64,
+    "stock": 156
+  },
+  {
+    "sku": "SKU0458",
+    "name": "Supplier B item 458",
+    "price": 926.83,
+    "stock": 293
+  },
+  {
+    "sku": "SKU0459",
+    "name": "Supplier B item 459",
+    "price": 2091.28,
+    "stock": 207
+  },
+  {
+    "sku": "SKU0460",
+    "name": "Supplier B item 460",
+    "price": 1768.79,
+    "stock": 280
+  },
+  {
+    "sku": "SKU0461",
+    "name": "Supplier B item 461",
+    "price": 1212.43,
+    "stock": 340
+  },
+  {
+    "sku": "SKU0462",
+    "name": "Supplier B item 462",
+    "price": 1934.93,
+    "stock": 71
+  },
+  {
+    "sku": "SKU0463",
+    "name": "Supplier B item 463",
+    "price": 2411.2,
+    "stock": 26
+  },
+  {
+    "sku": "SKU0464",
+    "name": "Supplier B item 464",
+    "price": 1292.95,
+    "stock": 261
+  },
+  {
+    "sku": "SKU0465",
+    "name": "Supplier B item 465",
+    "price": 1741.56,
+    "stock": 252
+  },
+  {
+    "sku": "SKU0466",
+    "name": "Supplier B item 466",
+    "price": 1475.57,
+    "stock": 164
+  },
+  {
+    "sku": "SKU0467",
+    "name": "Supplier B item 467",
+    "price": 1850.46,
+    "stock": 1
+  },
+  {
+    "sku": "SKU0468",
+    "name": "Supplier B item 468",
+    "price": 2410.81,
+    "stock": 382
+  },
+  {
+    "sku": "SKU0469",
+    "name": "Supplier B item 469",
+    "price": 1104.12,
+    "stock": 291
+  },
+  {
+    "sku": "SKU0470",
+    "name": "Supplier B item 470",
+    "price": 2396.72,
+    "stock": 214
+  },
+  {
+    "sku": "SKU0471",
+    "name": "Supplier B item 471",
+    "price": 1064.09,
+    "stock": 61
+  },
+  {
+    "sku": "SKU0472",
+    "name": "Supplier B item 472",
+    "price": 538.7,
+    "stock": 18
+  },
+  {
+    "sku": "SKU0473",
+    "name": "Supplier B item 473",
+    "price": 1809.38,
+    "stock": 67
+  },
+  {
+    "sku": "SKU0474",
+    "name": "Supplier B item 474",
+    "price": 1732.99,
+    "stock": 335
+  },
+  {
+    "sku": "SKU0475",
+    "name": "Supplier B item 475",
+    "price": 1956.38,
+    "stock": 399
+  },
+  {
+    "sku": "SKU0476",
+    "name": "Supplier B item 476",
+    "price": 2299.69,
+    "stock": 347
+  },
+  {
+    "sku": "SKU0477",
+    "name": "Supplier B item 477",
+    "price": 2179.87,
+    "stock": 16
+  },
+  {
+    "sku": "SKU0478",
+    "name": "Supplier B item 478",
+    "price": 1443.2,
+    "stock": 9
+  },
+  {
+    "sku": "SKU0479",
+    "name": "Supplier B item 479",
+    "price": 1053.34,
+    "stock": 308
+  },
+  {
+    "sku": "SKU0480",
+    "name": "Supplier B item 480",
+    "price": 2217.93,
+    "stock": 362
+  },
+  {
+    "sku": "SKU0481",
+    "name": "Supplier B item 481",
+    "price": 1973.73,
+    "stock": 274
+  },
+  {
+    "sku": "SKU0482",
+    "name": "Supplier B item 482",
+    "price": 1691.84,
+    "stock": 197
+  },
+  {
+    "sku": "SKU0483",
+    "name": "Supplier B item 483",
+    "price": 324.18,
+    "stock": 124
+  },
+  {
+    "sku": "SKU0484",
+    "name": "Supplier B item 484",
+    "price": 2478.12,
+    "stock": 331
+  },
+  {
+    "sku": "SKU0485",
+    "name": "Supplier B item 485",
+    "price": 209.89,
+    "stock": 329
+  },
+  {
+    "sku": "SKU0486",
+    "name": "Supplier B item 486",
+    "price": 2079.61,
+    "stock": 338
+  },
+  {
+    "sku": "SKU0487",
+    "name": "Supplier B item 487",
+    "price": 895.3,
+    "stock": 298
+  },
+  {
+    "sku": "SKU0488",
+    "name": "Supplier B item 488",
+    "price": 881.85,
+    "stock": 266
+  },
+  {
+    "sku": "SKU0489",
+    "name": "Supplier B item 489",
+    "price": 1132.37,
+    "stock": 100
+  },
+  {
+    "sku": "SKU0490",
+    "name": "Supplier B item 490",
+    "price": 2014.67,
+    "stock": 139
+  },
+  {
+    "sku": "SKU0491",
+    "name": "Supplier B item 491",
+    "price": 379.14,
+    "stock": 144
+  },
+  {
+    "sku": "SKU0492",
+    "name": "Supplier B item 492",
+    "price": 404.81,
+    "stock": 64
+  },
+  {
+    "sku": "SKU0493",
+    "name": "Supplier B item 493",
+    "price": 2202.23,
+    "stock": 279
+  },
+  {
+    "sku": "SKU0494",
+    "name": "Supplier B item 494",
+    "price": 2364.57,
+    "stock": 16
+  },
+  {
+    "sku": "SKU0495",
+    "name": "Supplier B item 495",
+    "price": null,
+    "stock": 303
+  },
+  {
+    "sku": "SKU0496",
+    "name": "Supplier B item 496",
+    "price": 1624.96,
+    "stock": 110
+  },
+  {
+    "sku": "SKU0497",
+    "name": "Supplier B item 497",
+    "price": 2265.84,
+    "stock": 378
+  },
+  {
+    "sku": "SKU0498",
+    "name": "Supplier B item 498",
+    "price": 1433.13,
+    "stock": 8
+  },
+  {
+    "sku": "SKU0499",
+    "name": "Supplier B item 499",
+    "price": 1478.83,
+    "stock": 290
+  },
+  {
+    "sku": "SKU0500",
+    "name": "Supplier B item 500",
+    "price": 838.96,
+    "stock": 17
+  },
+  {
+    "sku": "SKU0501",
+    "name": "Supplier B item 501",
+    "price": 388.69,
+    "stock": 262
+  },
+  {
+    "sku": "SKU0502",
+    "name": "Supplier B item 502",
+    "price": 706.91,
+    "stock": 131
+  },
+  {
+    "sku": "SKU0503",
+    "name": "Supplier B item 503",
+    "price": 1892.69
+  },
+  {
+    "sku": "SKU0504",
+    "name": "Supplier B item 504",
+    "price": 1118.78,
+    "stock": 387
+  },
+  {
+    "sku": "SKU0505",
+    "name": "Supplier B item 505",
+    "price": 909.84,
+    "stock": 244
+  },
+  {
+    "sku": "SKU0506",
+    "name": "Supplier B item 506",
+    "price": 1739.24,
+    "stock": 89
+  },
+  {
+    "sku": "SKU0507",
+    "name": "Supplier B item 507",
+    "price": 378.38,
+    "stock": 169
+  },
+  {
+    "sku": "SKU0508",
+    "name": "Supplier B item 508",
+    "price": 1654.44,
+    "stock": 150
+  },
+  {
+    "sku": "SKU0509",
+    "name": "Supplier B item 509",
+    "price": 1899.19,
+    "stock": 257
+  },
+  {
+    "sku": "SKU0510",
+    "name": "Supplier B item 510",
+    "price": 1834.87,
+    "stock": 161
+  },
+  {
+    "sku": "SKU0511",
+    "name": "Supplier B item 511",
+    "price": 662.54,
+    "stock": 286
+  },
+  {
+    "sku": "SKU0512",
+    "name": "Supplier B item 512",
+    "price": 1274.87,
+    "stock": 391
+  },
+  {
+    "sku": "SKU0513",
+    "name": "Supplier B item 513",
+    "price": 674.2,
+    "stock": 103
+  },
+  {
+    "sku": "SKU0514",
+    "name": "Supplier B item 514",
+    "price": 1880.83,
+    "stock": 377
+  },
+  {
+    "sku": "SKU0515",
+    "name": "Supplier B item 515",
+    "price": 1719.72,
+    "stock": 335
+  },
+  {
+    "sku": "SKU0516",
+    "name": "Supplier B item 516",
+    "price": 1926.87,
+    "stock": 263
+  },
+  {
+    "sku": "SKU0517",
+    "name": "Supplier B item 517",
+    "price": 1958.93,
+    "stock": 281
+  },
+  {
+    "sku": "SKU0518",
+    "name": "Supplier B item 518",
+    "price": 178.8,
+    "stock": 298
+  },
+  {
+    "sku": "SKU0519",
+    "name": "Supplier B item 519",
+    "price": null,
+    "stock": 316
+  },
+  {
+    "sku": "SKU0520",
+    "name": "Supplier B item 520",
+    "price": 1194.37,
+    "stock": 259
+  },
+  {
+    "sku": "SKU0521",
+    "name": "Supplier B item 521",
+    "price": 1325.89,
+    "stock": 263
+  },
+  {
+    "sku": "SKU0522",
+    "name": "Supplier B item 522",
+    "price": 243.37,
+    "stock": 382
+  },
+  {
+    "sku": "SKU0523",
+    "name": "Supplier B item 523",
+    "price": 1545.27,
+    "stock": 374
+  },
+  {
+    "sku": "SKU0524",
+    "name": "Supplier B item 524",
+    "price": 400.74,
+    "stock": 281
+  },
+  {
+    "sku": "SKU0525",
+    "name": "Supplier B item 525",
+    "price": 1179.78,
+    "stock": 39
+  },
+  {
+    "sku": "SKU0526",
+    "name": "Supplier B item 526",
+    "price": 433.46,
+    "stock": 295
+  },
+  {
+    "sku": "SKU0527",
+    "name": "Supplier B item 527",
+    "price": 494.14,
+    "stock": 214
+  },
+  {
+    "sku": "SKU0528",
+    "name": "Supplier B item 528",
+    "price": 384.05,
+    "stock": 109
+  },
+  {
+    "sku": "SKU0529",
+    "name": "Supplier B item 529",
+    "price": 2101.19,
+    "stock": 292
+  },
+  {
+    "sku": "SKU0530",
+    "name": "Supplier B item 530",
+    "price": 1459.56,
+    "stock": 146
+  },
+  {
+    "sku": "SKU0531",
+    "name": "Supplier B item 531",
+    "price": 645.85,
+    "stock": 199
+  },
+  {
+    "sku": "SKU0532",
+    "name": "Supplier B item 532",
+    "price": 331.05,
+    "stock": 254
+  },
+  {
+    "sku": "SKU0533",
+    "name": "Supplier B item 533",
+    "price": 1815.77,
+    "stock": 31
+  },
+  {
+    "sku": "SKU0534",
+    "name": "Supplier B item 534",
+    "price": 1330.4,
+    "stock": 311
+  },
+  {
+    "sku": "SKU0535",
+    "name": "Supplier B item 535",
+    "price": 855.81,
+    "stock": 86
+  },
+  {
+    "sku": "SKU0536",
+    "name": "Supplier B item 536",
+    "price": 541.17,
+    "stock": 74
+  },
+  {
+    "sku": "SKU0537",
+    "name": "Supplier B item 537",
+    "price": null,
+    "stock": 349
+  },
+  {
+    "sku": "SKU0538",
+    "name": "Supplier B item 538",
+    "price": 1250.46,
+    "stock": 24
+  },
+  {
+    "sku": "SKU0539",
+    "name": "Supplier B item 539",
+    "price": 1021.01,
+    "stock": 32
+  },
+  {
+    "sku": "SKU0540",
+    "name": "Supplier B item 540",
+    "price": 205.05,
+    "stock": 22
+  },
+  {
+    "sku": "SKU0541",
+    "name": "Supplier B item 541",
+    "price": 1392.51,
+    "stock": 19
+  },
+  {
+    "sku": "SKU0542",
+    "name": "Supplier B item 542",
+    "price": 913.74,
+    "stock": 355
+  },
+  {
+    "sku": "SKU0543",
+    "name": "Supplier B item 543",
+    "price": null,
+    "stock": 138
+  },
+  {
+    "sku": "SKU0544",
+    "name": "Supplier B item 544",
+    "price": 2407.68,
+    "stock": 125
+  },
+  {
+    "sku": "SKU0545",
+    "name": "Supplier B item 545",
+    "price": 1409.03,
+    "stock": 253
+  },
+  {
+    "sku": "SKU0546",
+    "name": "Supplier B item 546",
+    "price": 505.26,
+    "stock": 382
+  },
+  {
+    "sku": "SKU0547",
+    "name": "Supplier B item 547",
+    "price": 480.24,
+    "stock": 87
+  },
+  {
+    "sku": "SKU0548",
+    "name": "Supplier B item 548",
+    "price": 2086.44,
+    "stock": 261
+  },
+  {
+    "sku": "SKU0549",
+    "name": "Supplier B item 549",
+    "price": 1219.55,
+    "stock": 24
+  },
+  {
+    "sku": "SKU0550",
+    "name": "Supplier B item 550",
+    "price": 499.57,
+    "stock": 389
+  },
+  {
+    "sku": "SKU0551",
+    "name": "Supplier B item 551",
+    "price": 2064.42,
+    "stock": 177
+  },
+  {
+    "sku": "SKU0552",
+    "name": "Supplier B item 552",
+    "price": 1578.74,
+    "stock": 6
+  },
+  {
+    "sku": "SKU0553",
+    "name": "Supplier B item 553",
+    "price": 1186.16,
+    "stock": 232
+  },
+  {
+    "sku": "SKU0554",
+    "name": "Supplier B item 554",
+    "price": 2462.26,
+    "stock": 46
+  },
+  {
+    "sku": "SKU0555",
+    "name": "Supplier B item 555",
+    "price": 1540.4,
+    "stock": 232
+  },
+  {
+    "sku": "SKU0556",
+    "name": "Supplier B item 556",
+    "price": 1831.58,
+    "stock": 141
+  },
+  {
+    "sku": "SKU0557",
+    "name": "Supplier B item 557",
+    "price": 497.81,
+    "stock": 92
+  },
+  {
+    "sku": "SKU0558",
+    "name": "Supplier B item 558",
+    "price": 753.78,
+    "stock": 8
+  },
+  {
+    "sku": "SKU0559",
+    "name": "Supplier B item 559",
+    "price": 2271.84,
+    "stock": 249
+  },
+  {
+    "sku": "SKU0560",
+    "name": "Supplier B item 560",
+    "price": 997.33
+  },
+  {
+    "sku": "SKU9998",
+    "name": 12345,
+    "price": "free",
+    "stock": "many"
+  }
+]
